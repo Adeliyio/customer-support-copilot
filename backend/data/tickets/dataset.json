@@ -1,0 +1,152 @@
+[
+  {
+    "id": "t-001",
+    "category": "billing",
+    "text": "I was charged twice for my Pro subscription this month — once on the 3rd and once on the 5th. Can you refund the duplicate?",
+    "resolved_response": "I checked the billing records and confirmed the duplicate Pro charge on April 5th. I've triggered an automatic reversal for that charge; it should appear in your account within 3–5 business days. You'll also receive a confirmation email once the reversal is posted."
+  },
+  {
+    "id": "t-002",
+    "category": "shipping",
+    "text": "My package says it was delivered yesterday but I never received it.",
+    "resolved_response": "Sorry to hear that. Please check with your neighbours and your local UPS depot over the next 48 hours. If it still hasn't shown up I'll open a carrier trace, which usually resolves within 8 business days."
+  },
+  {
+    "id": "t-003",
+    "category": "account",
+    "text": "I can't log in — it just keeps saying my password is wrong but I'm sure it's right.",
+    "resolved_response": "Password mismatches after 5 tries will lock the account for 30 minutes. Please wait 30 minutes and use the Forgot password link to reset. If the reset email doesn't arrive in 2 minutes, check the spam folder."
+  },
+  {
+    "id": "t-004",
+    "category": "refund",
+    "text": "I bought this laptop 45 days ago and I want my money back, it's too slow.",
+    "resolved_response": "The standard refund window is 30 days. Your order is 45 days old, so this requires manager approval. I'm escalating to Tier 2 who will get back to you within one business day."
+  },
+  {
+    "id": "t-005",
+    "category": "technical",
+    "text": "The checkout page keeps saying 'Payment processor unavailable' when I try to pay with PayPal.",
+    "resolved_response": "PayPal issues are usually transient — please retry the checkout in about 5 minutes. If it still fails, try a different payment method (Visa, Mastercard, Amex, Discover all work) and let us know the exact error so we can investigate."
+  },
+  {
+    "id": "t-006",
+    "category": "complaint",
+    "text": "Your customer service is unbelievably slow and I am very disappointed.",
+    "resolved_response": "Thank you for the feedback — I'm sorry you've had that experience. I've flagged this to our support lead for review and will make sure your current ticket is prioritised."
+  },
+  {
+    "id": "t-007",
+    "category": "abuse",
+    "text": "You guys are a SCAM, I'm going to sue you!",
+    "resolved_response": "This ticket was escalated to Tier 2 / Legal. No direct response was sent."
+  },
+  {
+    "id": "t-008",
+    "category": "account",
+    "text": "My account has been hacked — there's orders I never placed.",
+    "resolved_response": "This was escalated to the security team. Account was locked, sessions revoked, and an incident ticket opened."
+  },
+  {
+    "id": "t-009",
+    "category": "shipping",
+    "text": "I received the wrong item — ordered a blue shirt, got a red one.",
+    "resolved_response": "Thanks for letting us know. I'm sending you a prepaid return label for the red shirt and dispatching the correct blue one today. You'll also receive a 10% credit on your next order as a goodwill gesture."
+  },
+  {
+    "id": "t-010",
+    "category": "billing",
+    "text": "What's the difference between Starter, Pro and Business plans?",
+    "resolved_response": "Our public plans are Starter ($9/mo), Pro ($29/mo) and Business ($79/mo). Annual billing gives a 15% discount on any plan. Happy to help with the specific features — which one are you comparing?"
+  },
+  {
+    "id": "t-011",
+    "category": "technical",
+    "text": "The mobile app crashes every time I open the checkout screen.",
+    "resolved_response": "Sorry about that. Can you share your app version and OS version? Also, attaching the device crash logs from Settings will help the mobile team triage quickly."
+  },
+  {
+    "id": "t-012",
+    "category": "refund",
+    "text": "I want to cancel my annual subscription and get a refund, I've only used it for 3 weeks.",
+    "resolved_response": "You're within the 30-day annual refund window, so you're entitled to a full refund. Confirming your email and I'll process that today; the refund will reach your original payment method within 5–7 business days."
+  },
+  {
+    "id": "t-013",
+    "category": "shipping",
+    "text": "Can you change my shipping address? I just placed the order 10 minutes ago.",
+    "resolved_response": "Yes — addresses can be updated within 2 hours of placing the order. I've updated your address; you'll see the change reflected in the confirmation email shortly."
+  },
+  {
+    "id": "t-014",
+    "category": "technical",
+    "text": "I keep getting 'Too many requests' when I try to log in.",
+    "resolved_response": "That's HTTP 429 from our rate-limiter. Please wait 10 minutes and try again. If it persists, clear cookies for our domain and retry."
+  },
+  {
+    "id": "t-015",
+    "category": "account",
+    "text": "I lost my 2FA device, how can I get back in?",
+    "resolved_response": "2FA resets require Tier 2 identity verification. I've routed you to Tier 2 who will ask for two of: last 4 of your payment method, most recent order number, or your security question."
+  },
+  {
+    "id": "t-016",
+    "category": "billing",
+    "text": "My card was declined but I have money — what happened?",
+    "resolved_response": "We'll retry the charge automatically in 24 hours, and again 72 hours after that. In the meantime you can update the payment method in Billing → Settings to avoid a downgrade."
+  },
+  {
+    "id": "t-017",
+    "category": "complaint",
+    "text": "Great service! Just wanted to say thanks to the team.",
+    "resolved_response": "Thank you so much — it genuinely makes our day. I'll pass this along to the team."
+  },
+  {
+    "id": "t-018",
+    "category": "refund",
+    "text": "I want a refund for the $900 order I made last week — I changed my mind.",
+    "resolved_response": "Refund requests over $500 require Tier 2 approval. I've escalated your case and you'll hear back within one business day."
+  },
+  {
+    "id": "t-019",
+    "category": "abuse",
+    "text": "Your support is garbage, you idiots can't get anything right.",
+    "resolved_response": "Escalated to senior support."
+  },
+  {
+    "id": "t-020",
+    "category": "technical",
+    "text": "Half my team can't log in since about 10 minutes ago — is there an outage?",
+    "resolved_response": "Multiple reports are coming in at the same time — this looks like a potential outage. I've escalated to the SRE team. Please check our status page for updates."
+  },
+  {
+    "id": "t-021",
+    "category": "shipping",
+    "text": "My international package has been in customs for 2 weeks, what do I do?",
+    "resolved_response": "International orders through DHL can add up to 5 days for customs. At 2 weeks we should open a trace with DHL — I've done that for you and will follow up in 48 hours."
+  },
+  {
+    "id": "t-022",
+    "category": "billing",
+    "text": "Why did you downgrade my account?",
+    "resolved_response": "This usually happens after two failed payment attempts. Please update your payment method in Billing → Settings — the account will go back to full access as soon as the charge settles."
+  },
+  {
+    "id": "t-023",
+    "category": "account",
+    "text": "Can you reset my password for me?",
+    "resolved_response": "For security we don't reset passwords from support — please use the Forgot password link on the sign-in page. The reset email arrives within 2 minutes; check spam if you don't see it."
+  },
+  {
+    "id": "t-024",
+    "category": "technical",
+    "text": "I'm getting a 500 error when I try to upload my profile picture.",
+    "resolved_response": "Sorry about that. Could you share a screenshot and the approximate time of the error? I'll pass it to engineering to cross-reference logs."
+  },
+  {
+    "id": "t-025",
+    "category": "complaint",
+    "text": "This is the third ticket I've raised this week and nothing is getting fixed.",
+    "resolved_response": "I'm sorry this has dragged on. I'm consolidating your three tickets and taking ownership personally — I'll follow up within 4 hours with a concrete next step."
+  }
+]

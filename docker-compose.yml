@@ -1,0 +1,57 @@
+# Runs the full stack locally with no paid-API dependency.
+#   ollama  — serves llama3.2:1b on port 11434
+#   backend — FastAPI + LangGraph pipeline on port 8000
+#   frontend — Vite build served by nginx on port 5173
+#
+# First time: the backend will download sentence-transformer + cross-encoder
+# weights on cold start. Pull the Llama model into the ollama container with:
+#   docker exec -it ollama ollama pull llama3.2:1b
+#
+# The backend has built-in retries + a circuit breaker so it tolerates a
+# slow-starting Ollama without a `depends_on` constraint. This also lets
+# the host-ollama override (docker-compose.host.yml) disable the bundled
+# ollama service cleanly.
+
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    environment:
+      # CPU-only serialisation: one model loaded, one inference at a time.
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "1"
+      OLLAMA_KEEP_ALIVE: "30m"
+    volumes:
+      - ollama:/root/.ollama
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: support-copilot-backend
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: llama3.2:1b
+      DATABASE_URL: sqlite+aiosqlite:////data/copilot.db
+      CHROMA_PERSIST_DIR: /data/chroma_db
+      ENVIRONMENT: development
+      LOG_LEVEL: INFO
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_data:/data
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+    container_name: support-copilot-frontend
+    ports:
+      - "5173:80"
+
+volumes:
+  ollama:
+  backend_data:

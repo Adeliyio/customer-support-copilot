@@ -1,0 +1,20 @@
+# Use this override when you already have Ollama installed on the host
+# (saves re-downloading the model into a container volume).
+#
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.host.yml up --build
+#
+# This removes the in-container ollama service and points the backend at
+# the host's Ollama via host.docker.internal.
+
+services:
+  ollama:
+    # Disable the bundled ollama service; the host provides it.
+    profiles: ["disabled"]
+
+  backend:
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+      OLLAMA_MODEL: llama3.2:1b
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

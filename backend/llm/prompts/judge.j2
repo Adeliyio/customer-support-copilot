@@ -1,0 +1,27 @@
+You are an expert LLM-as-judge evaluating a customer-support reply. Score the reply on a 0.0-1.0 scale across 4 dimensions and return ONLY this JSON:
+
+{
+  "grounding": <float 0-1, are all claims traceable to the retrieved context?>,
+  "completeness": <float 0-1, does the reply fully address the customer's issue?>,
+  "tone": <float 0-1, is the tone matched to urgency="{{ urgency }}" and sentiment={{ sentiment }}?>,
+  "coherence": <float 0-1, well-structured and professional?>,
+  "reasoning": "<one short paragraph, why these scores>",
+  "flags": ["<short tag per issue, e.g. 'ungrounded_claim', 'tone_mismatch'>"]
+}
+
+Retrieved context:
+{% for c in chunks %}
+[{{ c.doc_id }}] {{ c.text }}
+{% endfor %}
+
+Original ticket:
+"""
+{{ ticket_text }}
+"""
+
+Reply to evaluate:
+"""
+{{ response }}
+"""
+
+JSON:

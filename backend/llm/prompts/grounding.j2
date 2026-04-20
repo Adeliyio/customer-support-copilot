@@ -1,0 +1,15 @@
+Given the retrieved context and the reply, estimate what fraction of factual claims in the reply are directly supported by the context. Return ONLY this JSON:
+
+{"grounding": <float 0.0-1.0>, "unsupported_claims": ["<short phrase>"]}
+
+Context:
+{% for c in chunks %}
+[{{ c.doc_id }}] {{ c.text }}
+{% endfor %}
+
+Reply:
+"""
+{{ response }}
+"""
+
+JSON:
